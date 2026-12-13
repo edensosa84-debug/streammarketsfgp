@@ -25,7 +25,7 @@ document.addEventListener('DOMContentLoaded', () => {
     name: 'Disney+ - 1 mes',
     desc: 'Películas, series y clásicos de Disney, Pixar y Marvel.',
     price: 5.99,
-    img: 'https://upload.wikimedia.org/wikipedia/commons/3/3e/Disney%2B_logo.svg',
+    img: 'https://www.doramasyt.com/thumbs/imagen/girlfriend-2020-1726568263.webp?v=1.5.svg',
     available: true
   },
   {
